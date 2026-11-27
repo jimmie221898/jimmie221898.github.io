@@ -12,7 +12,7 @@ export interface PageMeta {
   path: string;
   title: string;
   description: string;
-  // Link-preview image (1200x630) in client/public; defaults to /og-image.png
+  // Link-preview image (1200x630) in client/public; defaults to /og-image-v3.png. Bump the version in the file name whenever the image changes: LinkedIn caches images by URL
   image?: string;
 }
 
@@ -30,7 +30,7 @@ export const pages: PageMeta[] = [
     title: "TerraScan Capstone · James Byrne",
     description:
       "TerraScan, my fourth year design project: a low-cost scanner that mounts on existing farm equipment and maps canopy density and plant health. I'm the team's firmware engineer.",
-    image: "/og-capstone.png",
+    image: "/og-capstone-v3.png",
   },
   ...projects.map(project => ({
     path: `/project/${project.id}`,
