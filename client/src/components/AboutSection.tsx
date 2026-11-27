@@ -145,10 +145,8 @@ export default function AboutSection() {
                 I'm an Electrical Engineering student at the University of
                 Waterloo, expected to graduate in April 2027, with a focus on
                 embedded systems, firmware development and hardware-software
-                integration. I enjoy working close to hardware, building
-                reliable low-level firmware, developing drivers and creating
-                practical engineering solutions that interact with real
-                hardware.
+                integration. I enjoy working close to hardware and building
+                reliable low-level firmware.
               </p>
               <p
                 className="font-body text-base leading-relaxed text-foreground"

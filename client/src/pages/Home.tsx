@@ -53,15 +53,14 @@ export default function Home() {
             </div>
 
             {/* Name */}
-            <a
-              href="/"
-              className="font-display text-6xl md:text-7xl lg:text-8xl font-bold text-foreground leading-[0.95] mb-6 animate-fade-up-delay-1"
+            <h1
+              className="font-display text-6xl md:text-7xl lg:text-8xl font-bold text-foreground leading-[0.95] tracking-normal mb-6 animate-fade-up-delay-1"
               style={{ fontFamily: "var(--font-display)" }}
             >
               James
               <br />
               <em className="text-primary not-italic">Byrne</em>
-            </a>
+            </h1>
 
             {/* Tagline */}
             <p

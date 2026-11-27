@@ -53,6 +53,9 @@ export default function ProjectPage() {
         {/* Subtle gradient overlay to keep it feeling clean */}
         <div className="absolute inset-0 bg-background/40" />
 
+        {/* Fade the top into the page so the transparent navbar stays readable */}
+        <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-background via-background/85 to-transparent" />
+
         <div className="absolute bottom-6 left-0 right-0">
           <div className="container">
             <span

@@ -25,12 +25,12 @@ export const projects: Project[] = [
     title: "STM32 Remote Debugger",
     tagline: "Raspberry Pi CM4 + STLINK-V3MODS",
     overview:
-      "Designed and assembled a custom carrier board enabling remote firmware development and real-time debugging of STM32 microcontrollers over ethernet.",
+      "Designed and assembled a custom carrier board enabling remote firmware development and real-time debugging of STM32 microcontrollers over Ethernet.",
     contributions: [
       "Designed a multi-layer PCB using KiCad integrating Raspberry Pi CM4 and STLINK-V3MODS.",
       "Implemented remote SWD debugging using OpenOCD and GDB server.",
-      "Routed high-speed interfaces (ethernet, USB, SD card) with signal integrity considerations.",
-      "Developed flexible power architecture supporting PoE and USB-C with current limiting and protection.",
+      "Routed high-speed interfaces (Ethernet, USB, SD card) with signal integrity considerations.",
+      "Developed a flexible power architecture supporting PoE and USB-C with current limiting and protection.",
       "Assembled, tested and validated the board on real STM32 targets.",
     ],
     technologies: [
@@ -61,11 +61,11 @@ export const projects: Project[] = [
     title: "Water Reservoir Irrigation Controller",
     tagline: "STM32 Nucleo Multi-Zone System",
     overview:
-      "Developed a scaled embedded system controller for multi-zone water reservoir irrigation system, automated pump operations and water distribution.",
+      "Developed an embedded controller for a scaled-down, multi-zone water reservoir irrigation system, automating pump operation and water distribution.",
     contributions: [
       "Designed firmware on an STM32 Nucleo MCU to control pump speed (PWM), servo valves and water level sensing via an ultrasonic sensor.",
       "Implemented UART and GPIO interfaces for manual control, terminal reporting, RGB LED indicators and dual seven-segment displays.",
-      "Developed a scaled time simulation logic to run a 24-hour irrigation cycle in a compressed demo time.",
+      "Wrote scaled-time simulation logic so a full 24-hour irrigation cycle could run in a short demo.",
       "Assembled a timer board PCB to keep track of and display system time.",
       "Created a breadboard prototype to test and validate real-time operation.",
       "Designed a custom PCB shield to replace the breadboard prototype, integrating all sensor and actuator connections.",
@@ -84,9 +84,9 @@ export const projects: Project[] = [
       "Proteus",
     ],
     outcomes: [
-      "Successfully automated multi-zone irrigation with various restrictions.",
+      "Automated multi-zone irrigation end to end, from water-level sensing to pump and valve control.",
       "Enabled visualization of water levels, pump operations and timings via terminal and display.",
-      "Experienced full design process from challenge to breadboard prototype and up to PCB design.",
+      "Took the design from problem statement to breadboard prototype to a custom PCB shield.",
     ],
     image: "/photos/PCB.PNG",
     gallery: ["/photos/PCB.PNG", "/photos/timer-board.webp"],

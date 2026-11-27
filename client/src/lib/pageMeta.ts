@@ -12,6 +12,8 @@ export interface PageMeta {
   path: string;
   title: string;
   description: string;
+  // Link-preview image (1200x630) in client/public; defaults to /og-image.png
+  image?: string;
 }
 
 const home: PageMeta = {
@@ -28,6 +30,7 @@ export const pages: PageMeta[] = [
     title: "TerraScan Capstone · James Byrne",
     description:
       "TerraScan, my fourth year design project: a low-cost scanner that mounts on existing farm equipment and maps canopy density and plant health. I'm the team's firmware engineer.",
+    image: "/og-capstone.png",
   },
   ...projects.map(project => ({
     path: `/project/${project.id}`,
