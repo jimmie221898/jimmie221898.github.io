@@ -5,11 +5,14 @@
  * the details for each job.
  */
 
+import { Tractor, type LucideIcon } from "lucide-react";
+
 export interface Org {
   name: string;
   location: string;
-  // Logo in /logos; without one the tile shows the initials
+  // Logo in /logos; without one the tile shows the icon, else the initials
   logo?: string;
+  icon?: LucideIcon;
   // Dark tile for logos drawn in light colours
   logoOnDark?: boolean;
 }
@@ -48,6 +51,12 @@ export const jobs: Job[] = [
     location: "Toronto, ON",
     logo: "/logos/clark.png",
     roles: [{ title: "Field Engineering Intern", dates: "Jan – Apr 2023" }],
+  },
+  {
+    name: "JC & J Byrne Farms",
+    location: "Ruscom Station, ON",
+    icon: Tractor,
+    roles: [{ title: "Farm Operations", dates: "Sep 2015 – Sep 2022" }],
   },
 ];
 

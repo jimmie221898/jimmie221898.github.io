@@ -30,6 +30,8 @@ function LogoTile({ org }: { org: Org }) {
     >
       {org.logo ? (
         <img src={org.logo} alt="" className="max-w-full max-h-full" />
+      ) : org.icon ? (
+        <org.icon className="w-6 h-6 text-muted-foreground" aria-hidden="true" />
       ) : (
         <span
           className="font-display text-sm font-semibold text-muted-foreground"
